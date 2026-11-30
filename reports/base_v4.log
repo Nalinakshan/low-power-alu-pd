@@ -1,0 +1,253 @@
+OpenROAD 26Q3-1080-gab6fd26351 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+######## alu_base ########
+non_clk has 19 ports; has_en = 0
+
+=== 1. POWER: tool default activity ===
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           3.768455e-05 1.186556e-06 9.273974e-11 3.887119e-05  25.8%
+Combinational        3.699185e-05 5.157002e-05 6.214506e-10 8.856250e-05  58.7%
+Clock                1.356757e-05 9.802541e-06 1.380225e-11 2.337012e-05  15.5%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                8.824393e-05 6.255913e-05 7.279927e-10 1.508038e-04 100.0%
+                            58.5%        41.5%         0.0%
+
+=== POWER: 2. data activity 0.1, EN high ===
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           3.768455e-05 1.186556e-06 9.273974e-11 3.887119e-05  25.8%
+Combinational        3.699185e-05 5.157002e-05 6.214506e-10 8.856250e-05  58.7%
+Clock                1.356757e-05 9.802541e-06 1.380225e-11 2.337012e-05  15.5%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                8.824393e-05 6.255913e-05 7.279927e-10 1.508038e-04 100.0%
+                            58.5%        41.5%         0.0%
+
+=== POWER: 2c. data activity 0.3, EN high (sanity check) ===
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           4.697617e-05 3.444968e-06 9.273974e-11 5.042123e-05  15.0%
+Combinational        1.100801e-04 1.525222e-04 6.214506e-10 2.626030e-04  78.1%
+Clock                1.356757e-05 9.802541e-06 1.380225e-11 2.337012e-05   6.9%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                1.706239e-04 1.657697e-04 7.279927e-10 3.363944e-04 100.0%
+                            50.7%        49.3%         0.0%
+
+=== POWER: 2b. EN duty = 1.0 ===
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           3.768455e-05 1.186556e-06 9.273974e-11 3.887119e-05  25.8%
+Combinational        3.699185e-05 5.157002e-05 6.214506e-10 8.856250e-05  58.7%
+Clock                1.356757e-05 9.802541e-06 1.380225e-11 2.337012e-05  15.5%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                8.824393e-05 6.255913e-05 7.279927e-10 1.508038e-04 100.0%
+                            58.5%        41.5%         0.0%
+
+=== POWER: 2b. EN duty = 0.75 ===
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           3.768455e-05 1.186556e-06 9.273974e-11 3.887119e-05  25.8%
+Combinational        3.699185e-05 5.157002e-05 6.214506e-10 8.856250e-05  58.7%
+Clock                1.356757e-05 9.802541e-06 1.380225e-11 2.337012e-05  15.5%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                8.824393e-05 6.255913e-05 7.279927e-10 1.508038e-04 100.0%
+                            58.5%        41.5%         0.0%
+
+=== POWER: 2b. EN duty = 0.5 ===
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           3.768455e-05 1.186556e-06 9.273974e-11 3.887119e-05  25.8%
+Combinational        3.699185e-05 5.157002e-05 6.214506e-10 8.856250e-05  58.7%
+Clock                1.356757e-05 9.802541e-06 1.380225e-11 2.337012e-05  15.5%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                8.824393e-05 6.255913e-05 7.279927e-10 1.508038e-04 100.0%
+                            58.5%        41.5%         0.0%
+
+=== POWER: 2b. EN duty = 0.25 ===
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           3.768455e-05 1.186556e-06 9.273974e-11 3.887119e-05  25.8%
+Combinational        3.699185e-05 5.157002e-05 6.214506e-10 8.856250e-05  58.7%
+Clock                1.356757e-05 9.802541e-06 1.380225e-11 2.337012e-05  15.5%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                8.824393e-05 6.255913e-05 7.279927e-10 1.508038e-04 100.0%
+                            58.5%        41.5%         0.0%
+
+=== POWER: 2b. EN duty = 0.1 ===
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           3.768455e-05 1.186556e-06 9.273974e-11 3.887119e-05  25.8%
+Combinational        3.699185e-05 5.157002e-05 6.214506e-10 8.856250e-05  58.7%
+Clock                1.356757e-05 9.802541e-06 1.380225e-11 2.337012e-05  15.5%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                8.824393e-05 6.255913e-05 7.279927e-10 1.508038e-04 100.0%
+                            58.5%        41.5%         0.0%
+
+=== POWER: 2b. EN duty = 0.0 ===
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           3.768455e-05 1.186556e-06 9.273974e-11 3.887119e-05  25.8%
+Combinational        3.699185e-05 5.157002e-05 6.214506e-10 8.856250e-05  58.7%
+Clock                1.356757e-05 9.802541e-06 1.380225e-11 2.337012e-05  15.5%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                8.824393e-05 6.255913e-05 7.279927e-10 1.508038e-04 100.0%
+                            58.5%        41.5%         0.0%
+
+=== 3. SETUP summary ===
+worst slack max 6.092
+Startpoint                           Endpoint                               Slack
+--------------------------------------------------------------------------------
+rst (input)                          out[0]$_DFF_PP0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    7.83
+a[1] (input)                         out[7]$_DFF_PP0_/D (sky130_fd_sc_hd__dfrtp_1)    6.09
+
+
+=== 3a. SETUP critical path detail ===
+Startpoint: rst (input port clocked by clk)
+Endpoint: out[0]$_DFF_PP0_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   2.00    2.00 v input external delay
+   0.02    2.02 v rst (in)
+   0.41    2.43 v input19/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   0.23    2.65 ^ _164_/Y (sky130_fd_sc_hd__inv_1)
+   0.00    2.66 ^ out[0]$_DFF_PP0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+           2.66   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.31   10.31   clock network delay (propagated)
+   0.00   10.31   clock reconvergence pessimism
+          10.31 ^ out[0]$_DFF_PP0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.17   10.48   library recovery time
+          10.48   data required time
+---------------------------------------------------------
+          10.48   data required time
+          -2.66   data arrival time
+---------------------------------------------------------
+           7.83   slack (MET)
+
+
+Startpoint: a[1] (input port clocked by clk)
+Endpoint: out[7]$_DFF_PP0_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   2.00    2.00 ^ input external delay
+   0.03    2.03 ^ a[1] (in)
+   0.58    2.61 ^ input2/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   0.11    2.72 v _161_/Y (sky130_fd_sc_hd__inv_1)
+   0.33    3.05 v _276_/SUM (sky130_fd_sc_hd__ha_1)
+   0.18    3.23 v _198_/X (sky130_fd_sc_hd__a21o_1)
+   0.17    3.40 v _199_/Y (sky130_fd_sc_hd__nor3b_2)
+   0.30    3.70 ^ _249_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.08    3.78 v _250_/Y (sky130_fd_sc_hd__nor2_1)
+   0.34    4.11 ^ _265_/Y (sky130_fd_sc_hd__o41ai_1)
+   0.00    4.11 ^ out[7]$_DFF_PP0_/D (sky130_fd_sc_hd__dfrtp_1)
+           4.11   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.32   10.32   clock network delay (propagated)
+   0.00   10.32   clock reconvergence pessimism
+          10.32 ^ out[7]$_DFF_PP0_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.11   10.21   library setup time
+          10.21   data required time
+---------------------------------------------------------
+          10.21   data required time
+          -4.11   data arrival time
+---------------------------------------------------------
+           6.09   slack (MET)
+
+
+
+=== 3b. HOLD with realistic output delay (min=0) ===
+worst slack min 1.354
+Startpoint                           Endpoint                               Slack
+--------------------------------------------------------------------------------
+rst (input)                          out[5]$_DFF_PP0_/RESET_B (sky130_fd_sc_hd__dfrtp_1)    1.95
+out[5]$_DFF_PP0_/Q (alu_base)        out[5] (output)                         1.35
+
+
+=== 4. CLOCK arrival / skew ===
+Clock clk
+rise -> rise
+    min     max
+ 0.0000  0.0000 source latency
+ 0.3143         network latency out[0]$_DFF_PP0_/CLK
+         0.3154 network latency out[5]$_DFF_PP0_/CLK
+---------------
+ 0.3143  0.3154 latency
+         0.0011 skew
+
+fall -> fall
+    min     max
+ 0.0000  0.0000 source latency
+ 0.2995         network latency out[0]$_DFF_PP0_/CLK
+         0.3004 network latency out[5]$_DFF_PP0_/CLK
+---------------
+ 0.2995  0.3004 latency
+         0.0009 skew
+
+
+Clock clk
+No launch/capture paths found.
+
+
+=== 5. MIN-PERIOD sweep, I/O = 0 ===
+--- period = 4.5 ns ---
+worst slack max 2.592
+--- period = 4.0 ns ---
+worst slack max 2.092
+--- period = 3.5 ns ---
+worst slack max 1.592
+--- period = 3.0 ns ---
+worst slack max 1.092
+--- period = 2.5 ns ---
+worst slack max 0.592
+--- period = 2.0 ns ---
+worst slack max 0.092
+--- period = 1.9 ns ---
+worst slack max -0.008
+--- period = 1.8 ns ---
+worst slack max -0.108
+--- period = 1.7 ns ---
+worst slack max -0.208
+
+DONE
